@@ -30,7 +30,7 @@ Here's how I added an empty plug to Slot 2, giving me a second set of presets on
 
 ## Dramatically reduced resolution at Step Length 9 ##
 
-Setting Step Length between 1 and 8 yields a similar resolution for recorded notes. Step length 9 (16 bars) does not.
+Setting Step Length between 1 and 8 yields a similar resolution for recorded notes. Step length 9 (16 bars) does not. When a track's step length is set to 9, a note held even slightly longer than one step will be last two full steps.
 
 To test this, I used the following procedure:
 
@@ -43,10 +43,12 @@ To test this, I used the following procedure:
 
 I got the following results:
 
-Step length 1: +0.0.03 (0.0.31 vs 0.0.34)
-Step length 2: -0.0.01  (0.0.63 vs 0.0.62)
-Step length 4: -0.0.02  (0.1.25 vs 0.1.23)
-Step length 8: -0.0.02 (0.2.50 vs 0.2.52)
-**Step length 9: +~1 measure (1.1.00 vs 2.0.91)**
+>Step length 1: +0.0.03 (0.0.31 vs 0.0.34)
 
-In other words, when a track's step length is set to 9, a note held even slightly longer than one step will be last two full steps.
+>Step length 2: -0.0.01  (0.0.63 vs 0.0.62)  
+
+>Step length 4: -0.0.02  (0.1.25 vs 0.1.23)
+
+>Step length 8: -0.0.02 (0.2.50 vs 0.2.52)
+
+>**Step length 9: +~1 measure (1.1.00 vs 2.0.91)**
