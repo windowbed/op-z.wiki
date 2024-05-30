@@ -61,3 +61,9 @@ I got the following results:
 >Step length 8: -0.0.02 (0.2.50 vs 0.2.52)
 
 >**Step length 9: +~1 measure (1.1.00 vs 2.0.91)**
+
+## Presets don't sound the same when you load them (+ workaround) ##
+
+OP-Z doesn't consistently load the last parameter page for presets--i.e., if you saved specific FX send values, panning, and volume with a preset, it will only sometimes load those values when you load the preset.
+
+If you load the preset before adjusting any parameters on last page of that track, it should load the last four parameters exactly as they're saved with the preset. If you've already altered the last page, loading the preset will not affect the last parameter page.
