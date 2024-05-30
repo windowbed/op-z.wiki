@@ -28,7 +28,16 @@ Here's how I added an empty plug to Slot 2, giving me a second set of presets on
 
 # Unhelpful Glitches #
 
-## Dramatically reduced resolution at Step Length 9 ##
+## App shows a flat line when opening up a sample in sample mode (+ workaround) ##
+
+This is annoying but fairly easy to correct by simply opening up another sample plug. In my experience, it will take a second before displaying the amplitude of the second sample, but once you re-open the first plug the flatline issue should be fixed.
+
+1. Close the current sample
+2. On the same track select a different plug that contains a sample
+3. Enter sample mode and wait for the sample to display
+4. Close the current sample and re-open the original sample
+
+## Dramatically reduced resolution at Step Length 9 (no workaround) ##
 
 Setting Step Length between 1 and 8 yields a similar resolution for recorded notes. Step length 9 (16 bars) does not. When a track's step length is set to 9, a note held even slightly longer than one step will be last two full steps.
 
