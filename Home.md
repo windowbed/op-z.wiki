@@ -1,6 +1,8 @@
-Welcome to the op-z wiki! I'm hoping to turn this into the most complete op-z resource available. I intend for the resource to help all skill levels, though my emphasis will be on more advanced topics not covered in the guide.
+Hello! I'm James, and I'm trying to make the most helpful OP-Z resource possible for my own sake.
 
-Please let me know if you would like to collaborate on this project.
+I hope this will help OP-Z users of all skill levels, though most pages will go much deeper than what most beginners will need.
+
+For now I'm taking sole ownership of this project, though I soon plan to add collaborators and I always welcome feedback, corrections, and suggestions.
 
 # Planned Topics #
 
