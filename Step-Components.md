@@ -40,10 +40,10 @@ You can also mimic Trigger Spark using Component Spark or Parameter Spark. The o
 Combine a Component Spark with `Velocity 9`, and all notes on that step will be played with 0 velocity when the Component Spark is active.<br /><br />
 Combine a Parameter Spark with a parameter lock on the volume and all notes on that step will be played with 0 volume when the Parameter Spark is active.<br /><br />*Note: If you’re controlling external gear you can likely use any filter/volume/amplitude parameter lock to accomplish this.*
 ## Value 0: Counter Reset ##
-Note: counter resets are probably the trickiest step component value to use, and they have a lot of unexpected limitations and behaviors.
+Note: counter resets are probably the trickiest step component value to use, and they have a lot of unexpected limitations and behaviors.<br /><br />
 Key points:
 * Counter resets will change the spark component’s internal “counter” back to 1, regardless of what pass it’s currently on.
 * They act globally, so a Trigger Spark 0 will reset the Trigger Spark counter for all tracks.
-* Only one Counter Reset can go on a step, otherwise none of them will work. In other words, `Parameter Spark 0`, `Component Spark 0`, and `Trigger Spark 0` on the same set will **not** reset any counters on any tracks.
+* Only one Counter Reset can go on a step, otherwise none of them will work. In other words, `Parameter Spark 0`, `Component Spark 0`, and `Trigger Spark 0` on the same set will **not** reset any counters on any tracks.<br /><br />
 Tip:
 * You can only skip a counter reset using a combination of `Jump` and `Component Spark` on the preceding step (eventual link here)
