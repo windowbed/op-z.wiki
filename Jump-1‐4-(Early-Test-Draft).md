@@ -1,7 +1,7 @@
 ## Splitting the pattern into 4 parts ##
 ### Step 1 ###
 ```mermaid
-flowchart BT
+flowchart TB
     subgraph Steps
         S1(((1)))
         S2(((2)))
@@ -60,7 +60,7 @@ flowchart BT
 
 ### Step 2 ###
 ```mermaid
-flowchart BT
+flowchart TB
     subgraph Steps
         S1(((1)))
         S2(((2)))
