@@ -68,7 +68,8 @@ I will typically use the names in this table:
 * I don't know if this has a formal name, but holding Track allows you to access a few more track parameters that aren't available elsewhere
 * Default note length - how long a trigger is held by default, adjusted by the first encoder
 * Note type - engine polyphony settings (e.g., mono/poly/legato for synth engines)
-* 
+* Quantization - moves recorded notes closer to the grid; controlled by the third knob
+* Portamento - changes the extent to which the engine "slides" between notes; controlled by the fourth knob
 
 ## Steps, Triggers, and Keys ##
 
