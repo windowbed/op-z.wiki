@@ -1,5 +1,5 @@
 # Intro & Template #
-This article assumes you understand how to add, edit, and remove step components but aren't sure what to do next. This gives you examples of ways I (James/windowbed) most often use step components. If you need help with adding/editing step components or are looking for a reference guide, read the reference page here: 
+This article assumes you understand how to add, edit, and remove step components but aren't sure what to do next. This gives you examples of ways I (James/windowbed) most often use step components. If you need help with adding/editing step components or are looking for a reference guide, read the [main step components article](https://github.com/windowbed/op-z/wiki/Step-Components#step-component-navigation).
 
 Examples will use this template, where the top row indicates the step, the middle row indicates the notes I'm using in my example, and the bottom row is a list of step components to add:
 
