@@ -24,8 +24,10 @@ This page will serve as a reference for terms used throughout this Wiki, thus th
 ### Track Names ###
 Tracks will be referred to either by number or by its name in the following table:
 <table>
-<tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td></tr>
-<tr><td>Kick</td><td>Snare</td><td>Hi-hat</td><td>Sample</td><td>Bass</td><td>Lead</td><td>Arp</td><td>Chords</td><td>FX1</td><td>FX2</td><td>Tape</td><td>Master</td><td>Performance</td><td>I/O</td><td>Lighting</td><td>Motion</td></tr>
+<tr align="center"><td><u>1</u></td><td>2</td><td>3</td><td>4</td><td><u>5</u></td><td>6</td><td>7</td><td>8</td></tr>
+<tr><td>Kick</td><td>Snare</td><td>Hi-hat</td><td>Sample</td><td>Bass</td><td>Lead</td><td>Arp</td><td>Chords</td></tr>
+<tr align="center"><td><u>9</u></td><td>10</td><td>11</td><td>12</td><td><u>13</u></td><td>14</td><td>15</td><td>16</td></tr>
+<tr><td>FX1</td><td>FX2</td><td>Tape</td><td>Master</td><td>Performance</td><td>I/O</td><td>Lighting</td><td>Motion</td></tr>
 </table>
 
 ### Track Engines ###
@@ -60,8 +62,14 @@ Tracks will be referred to either by number or by its name in the following tabl
 
 I will typically use the names in this table:
 <table>
-<tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td></tr>
-<tr><td>P1</td><td>P2</td><td>Filter</td><td>Resonance</td><td>Start/Attack</td><td>Decay/Attack</td><td>Hold/Sustain</td><td>Release/Decay</td><td>LFO Amount</td><td>LFO Speed</td><td>LFO Target/Destination</td><td>LFO Shape</td><td>FX1 Send</td><td>FX2 Send</td><td>Panning</td><td>Volume</td></tr>
+<tr align="center"><td>1</td><td>2</td><td>3</td><td>4</td></tr>
+<tr><td>P1</td><td>P2</td><td>Filter</td><td>Resonance</td></tr>
+<tr align="center"><td>5</td><td>6</td><td>7</td><td>8</td></tr>
+<tr><td>Start/<br />Attack</td><td>Decay/<br />Attack</td><td>Hold/<br />Sustain</td><td>Release/<br />Decay</td></tr>
+<tr align="center"><td>9</td><td>10</td><td>11</td><td>12</td></tr>
+<tr><td>LFO Amount</td><td>LFO Speed</td><td>LFO Target/Destination</td><td>LFO Shape</td></tr>
+<tr align="center"><td>13</td><td>14</td><td>15</td><td>16</td></tr>
+<tr><td>FX1 Send</td><td>FX2 Send</td><td>Panning</td><td>Volume</td></tr>
 </table>
 
 ### Track menu/parameter page 5 ###
@@ -93,8 +101,10 @@ I will typically use the names in this table:
 Step Components will be referred to by the following names, most of which match the TE guide:
 
 <table>
-<tr><td>F1</td><td>G1</td><td>A1</td><td>B1</td><td>C1</td><td>D1</td><td>E1</td><td>F2</td><td>G2</td><td>A2</td><td>B2</td><td>C2</td><td>D2</td><td>E2</td></tr>
-<tr><td>Pulse</td><td>Pulse Hold</td><td>Multiply</td><td>Velocity</td><td>Ramp Up</td><td>Ramp Down</td><td>Randomize</td><td>Portamento</td><td>Sweep</td><td>Tonality</td><td>Jump</td><td>Parameter Spark</td><td>Component Spark </td><td>Trigger Spark</td></tr>
+<tr align="center"><td>F1</td><td>G1</td><td>A1</td><td>B1</td><td>C1</td><td>D1</td><td>E1</td></tr>
+<tr><td>Pulse</td><td>Pulse Hold</td><td>Multiply</td><td>Velocity</td><td>Ramp Up</td><td>Ramp Down</td><td>Randomize</td></tr>
+<tr align="center"><td>F2</td><td>G2</td><td>A2</td><td>B2</td><td>C2</td><td>D2</td><td>E2</td></tr>
+<tr><td>Portamento</td><td>Sweep</td><td>Tonality</td><td>Jump</td><td>Parameter Spark</td><td>Component Spark </td><td>Trigger Spark</td></tr>
 </table>
 
 ### Step Component Values ###
