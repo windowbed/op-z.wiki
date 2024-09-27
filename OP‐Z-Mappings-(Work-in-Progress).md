@@ -20,7 +20,7 @@ Currently based entirely on my own gear. Constantly changing.
 <tr><td>16 (Volume)</td><td>7</td><td>Synth waveform</td></tr>
 </table>
 
-## OP-Z Copy & Paste
+## midi.json Copy & Paste
 Intended to be pasted directly into midi.json<br />
 *Note: be sure to remove the comma if you want track 16 to control TX-6*
 
@@ -55,7 +55,7 @@ Intended to be pasted directly into midi.json<br />
 <tr><td>16 (Volume)</td><td>16</td><td>Volume</td></tr>
 </table>
 
-## OP-Z Copy & Paste
+## midi.json Copy & Paste
 Intended to be pasted directly into midi.json<br />
 *Note: be sure to remove the comma if you want track 16 to control SimplexFM*
 
